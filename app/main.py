@@ -11,3 +11,8 @@ def home():
 @app.get("/health")
 def health():
     return {"status": "ok"}
+
+
+@app.get("/about")
+def about():
+    return {"project": "AI Notes API"}
